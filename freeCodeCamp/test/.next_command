@@ -212,3 +212,17 @@ mv ./images/footer.jpeg client/assets/images
 find
 rmdir images
 rm images/background.jpg
+rmdir images
+rmdir images
+mkdir images
+rmdir images
+rm images/header.jpg
+rm images/header.png
+find -name header.png
+find -name footer.jpeg
+find -name images
+cd /workspace/project/website
+rmdir images
+find images
+rm images/website
+rmdir images
