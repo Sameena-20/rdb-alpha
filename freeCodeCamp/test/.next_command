@@ -270,3 +270,4 @@ find
 rm --help
 rm -r fonts
 ls --color=auto website
+touch package.json
