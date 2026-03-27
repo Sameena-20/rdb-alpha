@@ -145,3 +145,4 @@ ls --color=auto website
 mv lato.font lato.ttf
 touch lato.font
 mv lato.font lato.ttf
+mv menlo.font menlo.otf
