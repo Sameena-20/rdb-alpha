@@ -126,3 +126,4 @@ rm header.jpg
 rm header.jpg
 rm header.png
 rm footer.jpeg
+ls --color=auto website
