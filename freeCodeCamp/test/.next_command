@@ -114,3 +114,4 @@ ls --color=auto images
 cd ..
 ls --color=auto website
 rm background.jpg
+ls --color=auto website
