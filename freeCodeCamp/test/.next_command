@@ -66,3 +66,4 @@ clear
 ls --color=auto has
 cd src
 pwd
+ls --color=auto
