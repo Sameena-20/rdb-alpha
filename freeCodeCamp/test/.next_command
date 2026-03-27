@@ -197,3 +197,7 @@ cd /workspace/project/website/client/assets/images
 cd ../../..
 cd images
 ls --color=auto images
+mv header.png website
+mv header.png ..
+touch header.png
+mv header.png ..
