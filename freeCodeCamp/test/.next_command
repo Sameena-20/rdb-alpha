@@ -204,3 +204,4 @@ mv header.png ..
 ls --color=auto images
 cd ..
 ls --color=auto website
+find -name images
