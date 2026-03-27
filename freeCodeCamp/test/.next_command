@@ -255,3 +255,6 @@ find icons
 mv CodeRoad.svg client/assets/icons
 mv freeCodeCamp.svg client/assets/icons
 find
+mkdir assets/fonts
+rmdir assets/fonts
+mkdir client/assets/fonts
