@@ -74,3 +74,4 @@ cd ..
 cd ../..
 ls --color=auto project
 clear
+mkdir website
