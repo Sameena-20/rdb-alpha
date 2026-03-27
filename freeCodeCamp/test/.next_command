@@ -251,3 +251,5 @@ touch CodeAlly.svg
 mv CodeAlly.svg client/assets/icons
 fins
 find
+find icons
+mv CodeRoad.svg client/assets/icons
