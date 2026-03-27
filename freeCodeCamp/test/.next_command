@@ -84,3 +84,5 @@ touch index.html
 touch styles.css
 ls --color=auto website
 touch index.js
+mkdir .gitignore
+touch .gitignore
