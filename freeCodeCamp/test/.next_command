@@ -227,3 +227,21 @@ find images
 rm images/website
 rmdir images
 ls --color=auto website
+mkdir assets/icons
+mkdir icons
+rmdir icons
+cd assets
+cd assets
+find website
+find
+mkdir assets
+mkdir assets/icons
+rmdir assets/icons
+cd assets
+mkdir icons
+rmdir assets/icons
+rmdir icons
+mkdir client/assets/icons
+cd..
+cd ..
+mkdir client/assets/icons
