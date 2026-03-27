@@ -109,3 +109,4 @@ ls --color=auto website
 mkdir images
 ls --color=auto websitee
 cp background.jpg images
+cd images
