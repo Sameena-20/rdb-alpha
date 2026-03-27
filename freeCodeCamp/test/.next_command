@@ -112,3 +112,4 @@ cp background.jpg images
 cd images
 ls --color=auto images
 cd ..
+ls --color=auto website
