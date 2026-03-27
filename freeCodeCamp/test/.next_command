@@ -226,3 +226,4 @@ rmdir images
 find images
 rm images/website
 rmdir images
+ls --color=auto website
