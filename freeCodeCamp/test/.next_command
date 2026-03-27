@@ -116,3 +116,5 @@ ls --color=auto website
 rm background.jpg
 ls --color=auto website
 cp header.png images
+cp footer.png images
+cp footer.jpeg images
