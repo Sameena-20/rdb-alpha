@@ -86,3 +86,4 @@ ls --color=auto website
 touch index.js
 mkdir .gitignore
 touch .gitignore
+ls --color=auto website
