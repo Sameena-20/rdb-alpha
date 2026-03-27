@@ -50,3 +50,4 @@ ls --color=auto test
 cd ..
 ls --color=auto freeCodeCamp
 more package.json
+clear
