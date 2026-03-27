@@ -293,3 +293,5 @@ cp --help
 cp -r website-boilerplate toms-website
 ls --color=auto project
 find toms-website
+find
+find website-boilerplate
