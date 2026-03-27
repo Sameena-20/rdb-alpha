@@ -155,3 +155,9 @@ touch roboto.woff
 mv roboto.woff fonts
 find website
 find
+mv lato.woff fonts
+mv lato.woff font
+mv lato.tff fonts
+touch lato.tff
+mv lato.tff fonts
+mv lato.ttf fonts
