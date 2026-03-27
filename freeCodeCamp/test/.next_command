@@ -205,3 +205,4 @@ ls --color=auto images
 cd ..
 ls --color=auto website
 find -name images
+mv header.png ./client/assets/images
