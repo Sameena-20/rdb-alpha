@@ -179,3 +179,5 @@ find -name src
 ls --color=auto website
 find
 cd client
+mkdir assests
+mkdir assets
