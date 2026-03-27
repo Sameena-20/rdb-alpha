@@ -93,3 +93,4 @@ ls --color=auto --all website
 cd ..
 cd website
 cd .
+touch background.jpg
