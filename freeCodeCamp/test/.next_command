@@ -78,3 +78,5 @@ mkdir website
 ls --color=auto website
 cd website
 ls --color=auto website
+echo "hello website"
+echo hello website
