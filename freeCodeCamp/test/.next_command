@@ -122,3 +122,6 @@ cd images
 ls --color=auto images
 cd ..
 ls --color=auto website
+rm header.jpg
+rm header.jpg
+rm header.png
