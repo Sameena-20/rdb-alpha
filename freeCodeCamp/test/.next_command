@@ -125,3 +125,4 @@ ls --color=auto website
 rm header.jpg
 rm header.jpg
 rm header.png
+rm footer.jpeg
