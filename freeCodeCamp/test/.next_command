@@ -57,3 +57,4 @@ ls --color=auto node_modules
 ls --color=auto -l node_modules
 cd has
 ls --color=auto had
+more README.md
